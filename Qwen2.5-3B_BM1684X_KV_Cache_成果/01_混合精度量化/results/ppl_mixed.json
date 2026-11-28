@@ -1,0 +1,9 @@
+{
+  "model": "/workspace/qwen_mixed_precision/qwen2.5-3b-mixed-f16-int4-seq512-1dev.bmodel",
+  "ppl": 10.301210855142315,
+  "avg_nll": 2.3322614470777827,
+  "evaluated_positions": 2457,
+  "avg_forward_latency_s": 0.5520099647461422,
+  "stride": 256,
+  "eval_positions": 64
+}

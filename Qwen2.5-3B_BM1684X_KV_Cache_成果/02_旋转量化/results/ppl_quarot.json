@@ -1,0 +1,9 @@
+{
+  "model": "/workspace/qwen_quarot/qwen2.5-3b-quarot-w4f16-seq512-1dev.bmodel",
+  "ppl": 10.15579747334743,
+  "avg_nll": 2.318044722066935,
+  "evaluated_positions": 2457,
+  "avg_forward_latency_s": 0.5622878372547925,
+  "stride": 256,
+  "eval_positions": 64
+}

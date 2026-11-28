@@ -1,0 +1,9 @@
+{
+  "model": "/workspace/qwen_dfrot/qwen2.5-3b-dfrot-w4f16-seq512-1dev.bmodel",
+  "ppl": 10.758816796118694,
+  "avg_nll": 2.375725585501249,
+  "evaluated_positions": 2457,
+  "avg_forward_latency_s": 0.5813348868730643,
+  "stride": 256,
+  "eval_positions": 64
+}

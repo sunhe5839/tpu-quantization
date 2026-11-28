@@ -1,0 +1,9 @@
+{
+  "model": "/workspace/qwen_spinquant/qwen2.5-3b-spinquant-w4f16-seq512-1dev.bmodel",
+  "ppl": 10.424298541055009,
+  "avg_nll": 2.34413947919131,
+  "evaluated_positions": 2457,
+  "avg_forward_latency_s": 0.637660684845629,
+  "stride": 256,
+  "eval_positions": 64
+}

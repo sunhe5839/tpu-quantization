@@ -1,0 +1,12 @@
+{
+  "model": "/workspace/qwen_gsr/qwen2.5-3b-k8pc-w4f16-seq512-1dev-dedup.bmodel",
+  "ppl": 6.508517371849127,
+  "avg_nll": 1.8731116840226254,
+  "evaluated_positions": 126,
+  "avg_forward_latency_s": 1.099761928830828,
+  "stride": 256,
+  "eval_positions": 64,
+  "h2o": false,
+  "h2o_heavy_budget": 0.1,
+  "h2o_recent_budget": 0.1
+}
